@@ -12,7 +12,7 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=dakshkumar&label=PROFILE+VIEWS&color=ff6600&style=for-the-badge&base=1500"/>
   <img src="https://img.shields.io/badge/STATUS-CODING%20MODE-ff6600?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/dynamic/json?color=ff6600&label=LAST%20UPDATED&query=%24.data%5B0%5D.commitTime&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fdakshkumar%2Fdakshkumar%2Fcommits&style=for-the-badge&logo=github"/>
+  <img src="https://img.shields.io/badge/LAST%20UPDATED-TODAY-ff6600?style=for-the-badge&logo=github"/>
 </p>
 
 <!--- 🎨 SPLIT LAYOUT: LEFT (PROFILE) | RIGHT (ANIME) 🎨 -->
@@ -45,12 +45,15 @@ class DakshKumar:
 me = DakshKumar()
 print(me.daily_mantra())
 
+<h3 align="center">🛠️ Tech Stack & Skills</h3>
 
-
-
-
-
-
-
-
-
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" width="50" height="50"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" width="50" height="50"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="50" height="50"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="50" height="50"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" width="50" height="50"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="50" height="50"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="50" height="50"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" width="50" height="50"/>
+</p>
