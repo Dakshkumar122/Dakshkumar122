@@ -45,3 +45,17 @@ class DakshKumar:
 me = DakshKumar()
 print(me.daily_mantra())
 
+
+
+
+
+SAP ABAP RAP      12 hrs 48 mins      ███████████████████░░░░░   75 %
+WEB DEVELOPMENT   09 hrs 21 mins      ███████████████░░░░░░░░░   60 %
+Python            05 hrs 42 mins      ███████████░░░░░░░░░░░░░   45 %
+CSS               03 hrs 18 mins      ████████▓░░░░░░░░░░░░░░░   35 %
+Others            01 hrs 54 mins      █████░░░░░░░░░░░░░░░░░░░   20 %
+
+
+
+
+
