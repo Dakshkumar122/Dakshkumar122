@@ -1,127 +1,56 @@
-<h1 align="center">Hi 👋, I'm Daksh Kumar</h1>
-<h3 align="center">SAP ABAP Developer | RAP Developer | Full Stack Web Developer | India 🇮🇳</h3>
-
-<img align="right" alt="Coding" width="400" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
-
-<p align="left">
-<img src="https://komarev.com/ghpvc/?username=dakshkumar&label=Profile%20views&color=0e75b6&style=flat" alt="profile views"/>
-</p>
-
----
-
-## 🚀 About Me
-
-🎓 Bachelor's of Arts (BA) Graduate  
-💻 Passionate **SAP ABAP Developer** with focus on **RAP Framework**  
-🌱 Currently learning **Advanced RAP & SAP Fiori/UI5**  
-🔥 Also skilled in **Full Stack Web Development**  
-🎯 Goal: Become an expert in **Modern ABAP & Enterprise SAP Development**
-
----
-
-## 🧑‍💻 Current Focus
-
-- 🔭 Working on **SAP RAP CRUD Applications**
-- 🌱 Learning **ABAP RAP Managed & Unmanaged**
-- 👯 Open to collaborate on **SAP & Web Development Projects**
-- 💬 Ask me about **SAP ABAP, RAP, CDS Views, Django, HTML, CSS, JavaScript**
-- ⚡ Fun fact: I love **Football ⚽ and Gaming 🎮**
-
----
-
-## 🌐 Connect With Me
-
-<p align="left">
-<a href="mailto:daksh258586@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/daksh-kumar-744234401/?skipRedirect=true">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/Dakshkumar122">
-<img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</p>
-
----
-
-# 💻 Tech Stack
-
-### SAP Technologies
-<p>
-<img src="https://img.shields.io/badge/SAP-0FAAFF?style=for-the-badge&logo=sap&logoColor=white"/>
-<img src="https://img.shields.io/badge/ABAP-0FAAFF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/RAP-FF6C37?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/OData-4CAF50?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Fiori-007CC3?style=for-the-badge"/>
-</p>
-
----
-
-### Web Development
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,python,django" />
-</p>
-
----
-
-### Tools
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
-</p>
-
----
-
-# 📂 Featured Projects
-
-## 1️⃣ SAP RAP CRUD Application
-✔ Developed RAP-based CRUD app in SAP S/4HANA  
-✔ Created CDS Views, Behavior Definition & Service Binding  
-✔ Exposed data using OData V2/V4  
-✔ Tested with Fiori Elements  
-
----
-
-## 2️⃣ Fees Management System
-✔ Built using **Python Django**  
-✔ Student record management  
-✔ Fee installment tracking  
-✔ Defaulter list  
-✔ Search & autofill functionality  
-
----
-
-# 📜 Certifications
-
-🏆 Full Stack Web Development — PKs Computer Institute  
-🏆 SAP ABAP with RAP Framework — Self Paced Learning  
-
----
-
-# 📊 GitHub Stats
-
+<!--- 🌟 DYNAMIC GRADIENT HEADER 🌟 -->
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=dakshkumar&show_icons=true&theme=tokyonight"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff0000,100:ff6600&height=200&section=header&text=Daksh%20Kumar&fontSize=70&fontColor=white&animation=fadeIn&fontAlignY=38&desc=SAP%20ABAP%20|%20RAP%20|%20Full%20Stack%20|%20India%20🇮🇳&descAlignY=55&descAlign=50"/>
 </p>
 
+<!--- 🎯 ANIMATED TYPING EFFECT 🎯 -->
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=dakshkumar&theme=tokyonight"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=500&color=FF6F00&center=true&vCenter=true&random=false&width=600&height=70&lines=⚡+SAP+ABAP+Developer+⚡;🚀+RAP+Framework+Expert+🚀;💻+Full+Stack+Web+Developer+💻;🔥+Always+Learning+Something+New+🔥" alt="Typing SVG"/>
 </p>
 
+<!--- 👁️ VISITOR COUNTER + TIME + STATUS 👁️ -->
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dakshkumar&layout=compact&theme=tokyonight"/>
+  <img src="https://komarev.com/ghpvc/?username=dakshkumar&label=PROFILE+VIEWS&color=ff6600&style=for-the-badge&base=1500"/>
+  <img src="https://img.shields.io/badge/STATUS-CODING%20MODE-ff6600?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/dynamic/json?color=ff6600&label=LAST%20UPDATED&query=%24.data%5B0%5D.commitTime&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fdakshkumar%2Fdakshkumar%2Fcommits&style=for-the-badge&logo=github"/>
 </p>
 
----
+<!--- 🎨 SPLIT LAYOUT: LEFT (PROFILE) | RIGHT (ANIME) 🎨 -->
+<table>
+  <tr>
+    <td width="55%">
+      
+### 👨‍💻 **About Me**
+      
+```python
+class DakshKumar:
+    def __init__(self):
+        self.name = "Daksh Kumar"
+        self.role = ["SAP ABAP Developer", "RAP Expert", "Full Stack Dev"]
+        self.location = "India 🇮🇳"
+        self.education = "Bachelor of Arts (BA)"
+        self.interests = ["Football ⚽", "Gaming 🎮", "Anime 🍥"]
+        self.goal = "Enterprise SAP Development Master 🎯"
+    
+    def current_focus(self):
+        return {
+            "framework": "RAP (Managed & Unmanaged)",
+            "learning": "Advanced RAP & SAP Fiori/UI5",
+            "building": "Enterprise CRUD Applications"
+        }
+    
+    def daily_mantra(self):
+        return "Code. Learn. Build. Repeat. ✨"
+    
+me = DakshKumar()
+print(me.daily_mantra())
 
-## 🐍 Contribution Snake
 
-<p align="center">
-<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg"/>
-</p>
 
----
 
-<h3 align="center">✨ "Code. Learn. Build. Repeat." ✨</h3>
+
+
+
+
+
+
